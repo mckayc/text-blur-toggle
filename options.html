@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Text Blur Toggle Settings</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  h1 { font-size: 1.5em; }
+  label { display: block; margin-top: 15px; font-weight: bold; }
+  input, select { margin-top: 5px; }
+  .note { font-size: 0.9em; color: #555; margin-top: 5px; }
+</style>
+</head>
+<body>
+  <h1>Text Blur Toggle Settings</h1>
+
+  <label for="blurPx">Blur intensity (pixels): <span id="blurValue">6</span></label>
+  <input type="range" id="blurPx" min="1" max="20" step="1">
+
+  <label for="blurMode">Blur type:</label>
+  <select id="blurMode">
+    <option value="shadow">Shadow</option>
+    <option value="fade">Fade</option>
+  </select>
+
+  <label>Keyboard shortcut:</label>
+  <div class="note">
+    Assign a shortcut in <a href="chrome://extensions/shortcuts" target="_blank">Chrome extension shortcuts</a>.
+    Default: Ctrl+Shift+X (Cmd+Shift+X on Mac)
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
